@@ -8,6 +8,8 @@
 
 **Engineers:** start with a live demo run, then clone a repo and run its scripts in your own test tenant. **Coding agents:** read a repo's `AGENTS.md` first for the repo map, verification suite, and repeatable test-tenant admin patterns.
 
+**Web front door:** [customer-innovation.github.io](https://customer-innovation.github.io/) — explore our interactive showcases, live tenant proofs, and agent-ready playbooks.
+
 ## Start here
 
 ### [`workiq-agent-poc`](https://github.com/customer-innovation/workiq-agent-poc) — [Interactive Showcase](https://customer-innovation.github.io/workiq-agent-poc/)
