@@ -2,7 +2,7 @@
   <a href="https://github.com/customer-innovation"><img src="https://raw.githubusercontent.com/customer-innovation/.github/main/brand/headers/org-hero.webp" alt="Captain, a frosted-glass figure in a warm amber cap, and Stoker, a small clear-glass robot with glowing teal eyes, riding their glowing all-glass tandem bicycle across a deep navy-to-indigo glass stage with trailing glass prisms" width="100%"></a>
 </p>
 
-# Hi, we're CIT — Customer Innovation Team 🚲
+# Hi, we're CIT — Microsoft's Customer Innovation Team
 
 **People and agents, riding tandem.** We build with customers in live Microsoft 365 tenants and share what works—reference architectures, working code, and agent-ready playbooks for Microsoft 365, Work IQ, and Copilot.
 
@@ -10,13 +10,13 @@
 
 ## Start here
 
-### [`workiq-agent-poc`](https://github.com/customer-innovation/workiq-agent-poc)
+### [`workiq-agent-poc`](https://github.com/customer-innovation/workiq-agent-poc) — [Interactive Showcase](https://customer-innovation.github.io/workiq-agent-poc/)
 
-<a href="https://github.com/customer-innovation/workiq-agent-poc"><img align="left" width="360" src="https://raw.githubusercontent.com/customer-innovation/.github/main/brand/headers/workiq-poc-hero.webp" alt="Captain and Stoker at a glass workshop table bridging glowing amber memory crystals and glowing teal workplace documents, envelopes, and chats while Stoker turns a brass key-plug"></a>
+<a href="https://customer-innovation.github.io/workiq-agent-poc/"><img align="left" width="360" src="https://raw.githubusercontent.com/customer-innovation/.github/main/brand/headers/workiq-poc-hero.webp" alt="Captain and Stoker at a glass workshop table bridging glowing amber memory crystals and glowing teal workplace documents, envelopes, and chats while Stoker turns a brass key-plug"></a>
 
-Two-way Microsoft Work IQ and shared-memory MCP, proven end to end in a live tenant. Connect agents to Microsoft 365 knowledge while keeping strict per-user boundaries intact—complete with Entra Agent User auth, a Custom Federated Copilot Connector, automated tenant bootstrap, and recorded demo videos.
+Two-way Microsoft Work IQ and shared-memory MCP, proven end to end in a live tenant. Connect agents to Microsoft 365 knowledge while keeping strict per-user boundaries intact—complete with Entra Agent User auth, a Custom Federated Copilot Connector, automated tenant bootstrap, and inline desktop and mobile demo videos on the [interactive showcase](https://customer-innovation.github.io/workiq-agent-poc/).
 
-**Start:** [Watch the demos](https://github.com/customer-innovation/workiq-agent-poc) · [Onboarding guide](https://github.com/customer-innovation/workiq-agent-poc/blob/main/ONBOARDING.md) · [Coding-agent guide (`AGENTS.md`)](https://github.com/customer-innovation/workiq-agent-poc/blob/main/AGENTS.md)
+**Start:** [Watch the demos](https://customer-innovation.github.io/workiq-agent-poc/#demos) · [Interactive showcase](https://customer-innovation.github.io/workiq-agent-poc/) · [GitHub repo](https://github.com/customer-innovation/workiq-agent-poc) · [Onboarding guide](https://github.com/customer-innovation/workiq-agent-poc/blob/main/ONBOARDING.md) · [Coding-agent guide (`AGENTS.md`)](https://github.com/customer-innovation/workiq-agent-poc/blob/main/AGENTS.md)
 
 <br clear="left">
 
