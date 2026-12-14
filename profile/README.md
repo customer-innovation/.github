@@ -47,3 +47,5 @@ Skip the repetitive Entra portal clicking and personal MFA phone taps. Four vend
     <img alt="Customer Innovation Team: Built with customers, for what's next" src="https://raw.githubusercontent.com/customer-innovation/.github/main/assets/cit-logo-dark.png" width="180">
   </picture>
 </p>
+
+<p align="center"><sub>Independent, unofficial open-source reference built against publicly documented Microsoft 365, Entra, and Work IQ APIs using synthetic data. Provided as-is under the MIT License, with no official Microsoft endorsement, support, or SLA.</sub></p>
