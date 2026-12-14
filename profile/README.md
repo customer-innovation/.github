@@ -4,6 +4,8 @@
 
 # Hi, we're CIT (Customer Innovation Team)
 
+<sub>Unofficial community reference · independent MIT samples built on publicly documented APIs</sub>
+
 **People and agents, riding tandem.** We build with customers in live M365 tenants and share what works: reference architectures, working code, and agent-ready playbooks for M365, Work IQ, and Copilot.
 
 **Engineers:** start with a live demo run, then clone a repo and run its scripts in your own test tenant. **Coding agents:** read a repo's `AGENTS.md` first for the repo map, verification suite, and repeatable test-tenant admin patterns.
